@@ -1,0 +1,13 @@
+{
+  "name": "storm-terms-of-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "STORM Terms of Service draft website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
